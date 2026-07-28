@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "64,11",
+        "cursorPosition": "64,10",
         "scrollLine": "44"
     },
     "folds": "",
-    "lastKnownWriteTime": 1785248139,
+    "lastKnownWriteTime": 1785248478,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1785248139092,
+    "last_content_update": 1785248478,
     "read_only": false,
     "read_only_alternatives": []
 }
