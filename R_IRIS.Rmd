@@ -35,3 +35,29 @@ write.csv(iris, "iris_28072026.csv")
 
 ```
 
+‎
++3
+-3
+Lines changed: 3 additions & 3 deletions
+Original file line number	Diff line number	Diff line change
+@@ -37,9 +37,9 @@ write.csv(iris, "iris.csv")
+```
+
+## Task 3: Filter 
+
+```{r iris3}
+
+# Filter rows where Species is "setosa"
+
+setosa_data <- subset(iris, Species == "setosa")
+
+write.table(
+  setosa_data,
+  file = "setosa_data.csv",
+  sep = ",",
+  row.names = FALSE,
+  col.names = FALSE,
+  quote = FALSE
+)
+
+```
