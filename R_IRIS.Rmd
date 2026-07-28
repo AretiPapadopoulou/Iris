@@ -61,3 +61,14 @@ write.table(
 )
 
 ```
+
+
+
+print(mean(iris$Petal.Length))
+
+
+
+
+
+
+
