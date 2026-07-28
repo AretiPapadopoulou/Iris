@@ -1,0 +1,65 @@
+---
+title: "Workshop"
+author: "Shunqi Zhang"
+date: "2026-07-21"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Task 0; Set Working Directory 
+
+```{r iris0, echo= F}
+
+#Set your OWN working directory 
+setwd("C:\\Users\\Areti\\Desktop\\Iris")
+
+```
+
+## Task 1: Read the csv
+```{r iris1, echo=FALSE}
+
+#Iris is available in R library 'datasets'
+iris <- iris
+
+print(iris)
+
+```
+## Task 2: Save the data 
+
+```{r iris2, echo=FALSE}
+
+write.csv(iris, "iris_28072026.csv")
+
+```
+
+‎
++3
+-3
+Lines changed: 3 additions & 3 deletions
+Original file line number	Diff line number	Diff line change
+@@ -37,9 +37,9 @@ write.csv(iris, "iris.csv")
+```
+
+## Task 3: Filter 
+
+```{r iris3}
+
+# Filter rows where Species is "setosa"
+
+setosa_data <- subset(iris, Species == "setosa")
+
+write.table(
+  setosa_data,
+  file = "setosa_data.csv",
+  sep = ",",
+  row.names = FALSE,
+  col.names = FALSE,
+  quote = FALSE
+)
+
+```
+
+#player2_test1
