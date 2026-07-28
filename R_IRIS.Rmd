@@ -63,3 +63,13 @@ write.table(
 ```
 
 #player2_test1
+
+
+print(mean(iris$Petal.Length))
+
+
+
+
+
+
+
